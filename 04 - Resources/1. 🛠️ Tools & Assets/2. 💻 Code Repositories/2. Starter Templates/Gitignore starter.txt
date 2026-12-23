@@ -1,0 +1,30 @@
+# Save this as .gitignore at the top of a project: git will not track what it lists.
+# One pattern per line. A line ending in / is a folder. ! keeps something back in.
+
+# Secrets: never commit these
+.env
+*.key
+secrets/
+
+# Systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# JavaScript
+node_modules/
+dist/
+build/
+
+# Data and output that can be made again
+out/
+*.log
+data/raw/
+!data/raw/README.md

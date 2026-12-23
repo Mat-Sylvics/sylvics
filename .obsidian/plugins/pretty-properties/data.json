@@ -1,0 +1,360 @@
+{
+  "hiddenProperties": [
+    "skill_status"
+  ],
+  "propertyPillColors": {
+    "🟣 Queued": {
+      "pillColor": {
+        "h": 281,
+        "s": 84,
+        "l": 29
+      },
+      "textColor": "pink"
+    },
+    "🔴 Backlog": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "🔵 Done": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "🟡 Paused": {
+      "pillColor": "orange",
+      "textColor": "yellow"
+    },
+    "🟢 Active": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "💰 Revenue Generating": {
+      "pillColor": {
+        "h": 0,
+        "s": 3,
+        "l": 36
+      }
+    },
+    "🛡️ Protect Revenue": {
+      "pillColor": {
+        "h": 0,
+        "s": 1,
+        "l": 35
+      }
+    },
+    "🔧 Admin / Low Value": {
+      "pillColor": {
+        "h": 0,
+        "s": 0,
+        "l": 35
+      }
+    },
+    "Low": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "Medium": {
+      "pillColor": "orange"
+    },
+    "High": {
+      "pillColor": "green"
+    },
+    "🟢 P3": {
+      "pillColor": "green"
+    },
+    "🟡 P2": {
+      "pillColor": "yellow"
+    },
+    "🔴 P1": {
+      "pillColor": "red"
+    },
+    "🪫 Draining": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "⚡ Charging": {
+      "pillColor": "green"
+    },
+    "💵 High": {
+      "pillColor": "green"
+    },
+    "🪙 Low": {
+      "pillColor": "red"
+    },
+    "Open": {
+      "pillColor": {
+        "h": 0,
+        "s": 0,
+        "l": 36
+      }
+    },
+    "In-progress": {
+      "pillColor": "blue"
+    },
+    "Completed": {
+      "pillColor": "green"
+    }
+  },
+  "propertyLongtextColors": {
+    "0": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "1": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "3": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "4": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "5": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "6": {
+      "pillColor": "purple",
+      "textColor": "purple"
+    },
+    "7": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "8": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "10": {
+      "pillColor": "purple",
+      "textColor": "purple"
+    },
+    "13": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "14": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "18": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "30": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "50": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "51": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "80": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "130": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "141": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "182": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "190": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "296": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "350": {
+      "pillColor": "green",
+      "textColor": "green"
+    },
+    "6.7": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "0.4": {
+      "pillColor": "purple",
+      "textColor": "purple"
+    },
+    "0.3": {
+      "pillColor": "red",
+      "textColor": "red"
+    },
+    "12.7": {
+      "pillColor": "purple",
+      "textColor": "purple"
+    },
+    "1.5": {
+      "pillColor": "purple",
+      "textColor": "purple"
+    },
+    "1.4": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "16.8": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "12.6": {
+      "pillColor": "purple",
+      "textColor": "purple"
+    },
+    "0.2": {
+      "pillColor": "purple",
+      "textColor": "purple"
+    },
+    "14.1": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    },
+    "Active": {
+      "pillColor": "green",
+      "textColor": "green"
+    }
+  },
+  "tagColors": {
+    "Culture/etymology": {
+      "pillColor": "blue",
+      "textColor": "blue"
+    }
+  },
+  "enableBanner": true,
+  "enableIcon": true,
+  "enableCover": true,
+  "bannerProperty": "banner",
+  "iconProperty": "icon",
+  "coverProperty": "cover",
+  "extraCoverProperties": [],
+  "bannerHeight": 150,
+  "bannerHeightMobile": 100,
+  "bannerHeightPopover": 100,
+  "bannerMargin": -20,
+  "bannerMarginMobile": 0,
+  "bannerFading": true,
+  "coverDefaultWidth1": 200,
+  "coverDefaultWidth2": 250,
+  "coverDefaultWidth3": 300,
+  "coverMaxHeight": 500,
+  "coverMaxHeightTopBottom": 400,
+  "coverVerticalWidth": 200,
+  "coverHorizontalWidth": 300,
+  "coverSquareWidth": 250,
+  "coverCircleWidth": 250,
+  "coverMaxWidthPopover": 150,
+  "progressProperties": {
+    "target": {
+      "maxNumber": 100
+    }
+  },
+  "allTasksCount": "tasks",
+  "completedTasksCount": "tasks_completed",
+  "uncompletedTasksCount": "tasks_uncompleted",
+  "completedTasksStatuses": [
+    "x"
+  ],
+  "uncompletedTasksStatuses": [
+    " "
+  ],
+  "bannersFolder": "",
+  "coversFolder": "",
+  "showColorSettings": true,
+  "showTextColorSettings": true,
+  "showHiddenSettings": false,
+  "showHiddenEmptySettings": false,
+  "iconsFolder": "",
+  "iconSize": 70,
+  "iconTopMargin": 70,
+  "iconTopMarginMobile": 44,
+  "iconTopMarginWithoutBanner": -10,
+  "iconLeftMargin": 0,
+  "iconGap": 10,
+  "bannerIconGap": 0,
+  "bannerIconGapMobile": 20,
+  "iconColor": "",
+  "iconColorDark": "",
+  "iconBackground": false,
+  "bannerPositionProperty": "banner_position",
+  "addPillPadding": "all",
+  "addBaseTagColor": true,
+  "enableTasksCount": true,
+  "enableColorButtonInBases": false,
+  "customDateFormat": "",
+  "customDateTimeFormat": "",
+  "enableCustomDateFormat": false,
+  "enableCustomDateFormatInBases": false,
+  "enableRelativeDateColors": false,
+  "settingsTab": "PROPERTY_SETTINGS",
+  "enableTaskNotesCount": false,
+  "allTNTasksCount": "tn_tasks",
+  "completedTNTasksCount": "tn_tasks_completed",
+  "uncompletedTNTasksCount": "tn_tasks_uncompleted",
+  "allTNProjectTasksCount": "tn_project_tasks",
+  "completedTNProjectTasksCount": "tn_project_tasks_completed",
+  "uncompletedTNProjectTasksCount": "tn_project_tasks_uncompleted",
+  "allTNInlineTasksCount": "tn_inline_tasks",
+  "completedTNInlineTasksCount": "tn_inline_tasks_completed",
+  "uncompletedTNInlineTasksCount": "tn_inline_tasks_uncompleted",
+  "allTNAndCheckboxTasksCount": "tn_and_checkbox_tasks",
+  "completedTNAndCheckboxTasksCount": "tn_and_checkbox_tasks_completed",
+  "uncompletedTNAndCheckboxTasksCount": "tn_and_checkbox_tasks_uncompleted",
+  "enableColoredProperties": true,
+  "enableColoredInlineTags": true,
+  "nonLatinTagsSupport": false,
+  "enableColorButton": true,
+  "propertySearchKey": "Ctrl",
+  "showTagColorSettings": true,
+  "iconSizeMobile": 70,
+  "iconSizePopover": 50,
+  "hidePropertiesInPropTab": false,
+  "autoTasksCount": true,
+  "enableColoredTagsInTagPane": true,
+  "mathProperties": [],
+  "enableMath": false,
+  "dataVersion": 0,
+  "dateColors": {
+    "past": {
+      "pillColor": "default",
+      "textColor": "default"
+    },
+    "present": {
+      "pillColor": "default",
+      "textColor": "default"
+    },
+    "future": {
+      "pillColor": "default",
+      "textColor": "default"
+    }
+  },
+  "coverPosition": "left",
+  "enableBannersInPopover": false,
+  "enableIconsInPopover": false,
+  "enableCoversInPopover": false,
+  "hideAllEmptyProperties": false,
+  "hiddenWhenEmptyProperties": [],
+  "iconInTitle": false,
+  "titleIconSize": 30,
+  "titleTextIconMatchTitleSize": true,
+  "imageLinkFormat": "link",
+  "hideMetadataContainerIfAllPropertiesHiddenEditing": false,
+  "hideMetadataContainerIfAllPropertiesHiddenReading": false,
+  "autoHidePropertiesWithBanner": false,
+  "hideCoverCollapsed": false,
+  "hidePropTitle": false,
+  "hideAddPropertyButton": false
+}

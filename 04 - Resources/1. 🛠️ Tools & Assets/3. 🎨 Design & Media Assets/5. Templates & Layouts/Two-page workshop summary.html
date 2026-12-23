@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Workshop summary, two pages</title>
+<!-- Print to PDF, A4. Write page 2 first. Cut until it fits, without changing the size. Send within three working days. -->
+<style>
+  @page { size: A4; margin: 18mm; }
+  body { margin: 0; background: #e9e7e2; font: 11pt/1.5 Georgia, serif; color: #222; }
+  .page { width: 174mm; min-height: 250mm; margin: 12px auto; padding: 18mm; background: #fff; box-sizing: border-box; display: flex; flex-direction: column; gap: 8mm; }
+  .box { border-top: 1px solid #999; padding-top: 3mm; }
+  .lab { font: 9pt Helvetica, Arial, sans-serif; font-variant: small-caps; letter-spacing: 0.08em; color: #666; margin: 0 0 2mm; }
+  .grow { flex: 1; }
+  .hint { color: #999; font-style: italic; }
+  @media print { body { background: none; } .page { margin: 0; page-break-after: always; } }
+</style>
+<div class="page">
+  <div class="box"><p class="lab">What the room decided</p><p class="hint">One sentence, in their words.</p></div>
+  <div class="box grow"><p class="lab">The exercises</p><p class="hint">One short paragraph each, with what came out of it.</p></div>
+  <div class="box"><p class="lab">One chart, at most</p><p class="hint">In the house style for charts.</p></div>
+</div>
+<div class="page">
+  <div class="box"><p class="lab">Questions I did not answer well</p><p class="hint">The question, then my better answer.</p></div>
+  <div class="box grow"><p class="lab">On Monday</p><p class="hint">Three lines, each with a name from the room.</p></div>
+  <div class="box"><p class="lab">Where the exercises came from</p><p class="hint">So the room can run them without me.</p></div>
+</div>
+</html>

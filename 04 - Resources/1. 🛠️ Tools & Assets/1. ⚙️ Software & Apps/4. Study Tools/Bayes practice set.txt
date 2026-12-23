@@ -1,0 +1,67 @@
+BAYES PRACTICE SET
+Written 29 Oct 2025, the evening the Bayes quiz came back at 7 out of 10.
+Each problem aims at a mistake I actually made, not at the chapter.
+
+The rule, in words:
+  what I believed before, times how much more likely the evidence is if it is true than if it is not,
+  gives what I should believe after. Work in odds; convert at the end.
+
+----------------------------------------------------------------
+GROUP 1  ODDS OR PROBABILITY
+Convert before anything else, and write the conversion out even when it feels insulting.
+----------------------------------------------------------------
+ 1. The odds that a load is delayed are 1 to 4. A late pickup is 3 times as likely for a delayed load
+    as for one that is on time. The pickup is late. How likely is the delay now?
+ 2. The odds that a carrier's scan is wrong are 1 to 9. A check flags 90% of wrong scans and 20% of
+    right ones. It flags this scan. How likely is it to be wrong?
+ 3. The odds of rain tomorrow are 2 to 3. The forecast says rain on 80% of rainy days and on 30% of
+    dry ones. It says rain. How likely is rain?
+ 4. A probability this time: 20% that a customer renews early. An early question about pricing is
+    6 times as likely from a customer who renews early. The question comes. How likely is renewal?
+
+----------------------------------------------------------------
+GROUP 2  THE SAME RUMOUR TWICE
+Decide whether two pieces of evidence are separate before updating once or twice. (Hale's name.)
+----------------------------------------------------------------
+ 5. 10% chance a customer is leaving. A colleague says they are; such a report is 4 times as likely
+    if it is true. A second colleague says the same, and heard it from the first. Now?
+ 6. 5% of pallets in a batch are damaged. Two sensors that do not share anything each flag this
+    pallet; each flag is 10 times as likely on a damaged pallet. Now?
+ 7. 20% chance of a real spike in exceptions. The dashboard shows one (5 times as likely if real).
+    An email reports the spike too, quoting the dashboard. Now?
+ 8. 25% chance a carrier is running late today. Two dispatchers, on different floors, each report it;
+    each report is 3 times as likely if it is true. Now?
+
+----------------------------------------------------------------
+GROUP 3  THE TABLE OF A THOUSAND
+Redo it as a count. Slow, and never wrong.
+----------------------------------------------------------------
+ 9. The taxi. 85% of a town's taxis are green, 15% blue. A witness says the taxi was blue; witnesses
+    get the colour right 80% of the time. How likely was it blue?
+10. A fault happens on 2 nights in 100. The alarm goes off on 95% of fault nights and on 10% of
+    ordinary ones. It goes off tonight. How likely is a fault?
+11. 2% of loads are damaged. Inspection flags 90% of damaged loads and 5% of sound ones. A load is
+    flagged. How likely is it damaged?
+12. 5% of patients have the condition. The test finds 80% of those who have it and wrongly flags 10%
+    of those who do not. A test is positive. How likely is the condition?
+
+EXTRA, UNSCORED
+Draw the square from memory (the Bayes video) and check it against problem 9's count.
+
+
+
+================================================================
+BACK OF THE SHEET (answers)
+================================================================
+ 1. Odds 1:4 x 3 = 3:4                     -> 3/7  = 43%
+ 2. Odds 1:9 x (0.9/0.2 = 4.5) = 4.5:9 = 1:2 -> 1/3  = 33%
+ 3. Odds 2:3 x (0.8/0.3) = 16:9            -> 16/25 = 64%
+ 4. 20% = odds 1:4. x 6 = 6:4              -> 6/10 = 60%
+ 5. Once, not twice: 1:9 x 4 = 4:9         -> 31%   (twice would say 64%)
+ 6. Twice, they are separate: 1:19 x 10 x 10 = 100:19 -> 84%
+ 7. Once: 1:4 x 5 = 5:4                    -> 56%   (twice would say 86%)
+ 8. Twice: 1:3 x 3 x 3 = 9:3 = 3:1          -> 75%
+ 9. 1,000 taxis: 150 blue, 120 called blue. 850 green, 170 called blue.   120 / 290 = 41%
+10. 1,000 nights: 20 faults, 19 alarms. 980 ordinary, 98 alarms.          19 / 117 = 16%
+11. 1,000 loads: 20 damaged, 18 flagged. 980 sound, 49 flagged.          18 / 67  = 27%
+12. 1,000 patients: 50 ill, 40 positive. 950 well, 95 positive.          40 / 135 = 30%

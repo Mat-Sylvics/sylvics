@@ -1,0 +1,63 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "99 - Meta/2. Templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "07 - Journal/01 Daily",
+      "template": "99 - Meta/2. Templates/5. 📅 Journal/Template - Daily.md"
+    },
+    {
+      "folder": "07 - Journal/02 Weekly",
+      "template": "99 - Meta/2. Templates/5. 📅 Journal/Template - Weekly.md"
+    },
+    {
+      "folder": "07 - Journal/03 Monthly",
+      "template": "99 - Meta/2. Templates/5. 📅 Journal/Template - Monthly.md"
+    },
+    {
+      "folder": "07 - Journal/04 Quarterly",
+      "template": "99 - Meta/2. Templates/5. 📅 Journal/Template - Quarterly.md"
+    },
+    {
+      "folder": "07 - Journal/05 Yearly",
+      "template": "99 - Meta/2. Templates/5. 📅 Journal/Template - Yearly.md"
+    },
+    {
+      "folder": "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures",
+      "template": "99 - Meta/2. Templates/3. 📚 Resources/5. 📚 Sources/Template - Lecture.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    ""
+  ],
+  "intellisense_render": 1,
+  "ignore_folders_on_creation": [
+    {
+      "folder": ""
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "AnuPpuccin Themes Extended",
+    "Komorebi Dashboard"
+  ],
+  "baseFontSize": 16,
+  "cssTheme": "AnuPpuccin",
+  "showRibbon": false,
+  "translucency": false
+}

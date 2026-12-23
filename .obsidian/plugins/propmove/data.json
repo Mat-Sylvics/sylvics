@@ -1,0 +1,561 @@
+{
+  "properties": [
+    {
+      "name": "Archive_Status",
+      "mappings": [
+        {
+          "value": "Active",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/1. 🪞 Core Statements",
+          "operator": "equals"
+        },
+        {
+          "value": "Archived",
+          "folder": "08 - Archive/2. Planning/1. ⚖️ Alignment/1. 🪞 Core Statements",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Belief_Status",
+      "mappings": [
+        {
+          "value": "📦 Overcome / Discarded",
+          "folder": "08 - Archive/2. Planning/1. ⚖️ Alignment/3. 🧠 Beliefs & Paradigms",
+          "operator": "equals"
+        },
+        {
+          "value": "🟢 Core",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/3. 🧠 Beliefs & Paradigms",
+          "operator": "equals"
+        },
+        {
+          "value": "🟡 Developing",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/3. 🧠 Beliefs & Paradigms",
+          "operator": "equals"
+        },
+        {
+          "value": "🟠 Challenged",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/3. 🧠 Beliefs & Paradigms",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Value_Status",
+      "mappings": [
+        {
+          "value": "📦 Archived",
+          "folder": "08 - Archive/2. Planning/1. ⚖️ Alignment/2. 🧭 Values & Virtues",
+          "operator": "equals"
+        },
+        {
+          "value": "🌟 Radiant",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/2. 🧭 Values & Virtues",
+          "operator": "equals"
+        },
+        {
+          "value": "🟢 Active",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/2. 🧭 Values & Virtues",
+          "operator": "equals"
+        },
+        {
+          "value": "🟡 Flickering",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/2. 🧭 Values & Virtues",
+          "operator": "equals"
+        },
+        {
+          "value": "🔴 Dormant",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/2. 🧭 Values & Virtues",
+          "operator": "equals"
+        },
+        {
+          "value": "⚠️ Compromised",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/2. 🧭 Values & Virtues",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Memory_Status",
+      "mappings": [
+        {
+          "value": "🟢 Core",
+          "folder": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/4. 🕰️ Roots & Memories",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Archetype_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/1. ⚖️ Alignment/4. 🎭 Archetypes",
+          "operator": "equals"
+        },
+        {
+          "value": "🌱 Aspirational",
+          "folder": "02 - Planning/1. ⚖️ Alignment/2. 🎭 Archetypes",
+          "operator": "equals"
+        },
+        {
+          "value": "🏗️ Developing",
+          "folder": "02 - Planning/1. ⚖️ Alignment/2. 🎭 Archetypes",
+          "operator": "equals"
+        },
+        {
+          "value": "👑 Embodied",
+          "folder": "02 - Planning/1. ⚖️ Alignment/2. 🎭 Archetypes",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Affirmation_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/1. ⚖️ Alignment/5. 💭 Affirmations",
+          "operator": "equals"
+        },
+        {
+          "value": "🌱 Sown",
+          "folder": "02 - Planning/1. ⚖️ Alignment/3. 💭 Affirmations",
+          "operator": "equals"
+        },
+        {
+          "value": "🌿 Sprouting",
+          "folder": "02 - Planning/1. ⚖️ Alignment/3. 💭 Affirmations",
+          "operator": "equals"
+        },
+        {
+          "value": "🌳 Rooted",
+          "folder": "02 - Planning/1. ⚖️ Alignment/3. 💭 Affirmations",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Goal_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/2. ♟️ Strategy/1. 🎯 Goals",
+          "operator": "equals"
+        },
+        {
+          "value": "🗺️ Planning",
+          "folder": "02 - Planning/2. ♟️ Strategy/1. 🎯 Goals",
+          "operator": "equals"
+        },
+        {
+          "value": "🏃‍♂️ In Progress",
+          "folder": "02 - Planning/2. ♟️ Strategy/1. 🎯 Goals",
+          "operator": "equals"
+        },
+        {
+          "value": "🏆 Achieved",
+          "folder": "02 - Planning/2. ♟️ Strategy/1. 🎯 Goals",
+          "operator": "equals"
+        },
+        {
+          "value": "⏸️ Paused",
+          "folder": "02 - Planning/2. ♟️ Strategy/1. 🎯 Goals",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Habit_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/2. ♟️ Strategy/2. 🔹 Habits",
+          "operator": "equals"
+        },
+        {
+          "value": "🧱 Building",
+          "folder": "02 - Planning/2. ♟️ Strategy/2. 🔹 Habits",
+          "operator": "equals"
+        },
+        {
+          "value": "🔄 Consistent",
+          "folder": "02 - Planning/2. ♟️ Strategy/2. 🔹 Habits",
+          "operator": "equals"
+        },
+        {
+          "value": "⚙️ Automatic",
+          "folder": "02 - Planning/2. ♟️ Strategy/2. 🔹 Habits",
+          "operator": "equals"
+        },
+        {
+          "value": "⏸️ Paused",
+          "folder": "02 - Planning/2. ♟️ Strategy/2. 🔹 Habits",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Skill_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/2. ♟️ Strategy/3. ♦️ Skills",
+          "operator": "equals"
+        },
+        {
+          "value": "⚪ Not Started",
+          "folder": "02 - Planning/2. ♟️ Strategy/3. ♦️ Skills",
+          "operator": "equals"
+        },
+        {
+          "value": "🟡 Learning",
+          "folder": "02 - Planning/2. ♟️ Strategy/3. ♦️ Skills",
+          "operator": "equals"
+        },
+        {
+          "value": "🟢 Maintaining",
+          "folder": "02 - Planning/2. ♟️ Strategy/3. ♦️ Skills",
+          "operator": "equals"
+        },
+        {
+          "value": "👑 Mastered",
+          "folder": "02 - Planning/2. ♟️ Strategy/3. ♦️ Skills",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Project_Status",
+      "mappings": [
+        {
+          "value": "💡 Idea / Brainstorming",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "⚪ Not Started",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "📝 Planning",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "🏃 In Progress",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "⏳ Waiting / Blocked",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "⏸️ Paused",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "❌ Cancelled",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "🏆 Achieved",
+          "folder": "02 - Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        },
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/3. 🚀 Execution/1. 📂 Projects",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Task_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "📥 Inbox",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "🗃️ Latent",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "📋 Queued",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "📅 Scheduled",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "⚡ Active",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "⏸️ Paused",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "🤝 Delegated",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "⏳ Waiting",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "✅ Completed",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "📚 Studying",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "🗃️ Reviewing",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "⚡ Ready",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "✅ Taken",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        },
+        {
+          "value": "💯 Graded",
+          "folder": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Decision_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/3. 🚀 Execution/3. 📜 Decision Log",
+          "operator": "equals"
+        },
+        {
+          "value": "✅ Decided",
+          "folder": "02 - Planning/3. 🚀 Execution/3. 📜 Decision Log",
+          "operator": "equals"
+        },
+        {
+          "value": "🤔 Pending",
+          "folder": "02 - Planning/3. 🚀 Execution/3. 📜 Decision Log",
+          "operator": "equals"
+        },
+        {
+          "value": "📥 Inbox",
+          "folder": "02 - Planning/3. 🚀 Execution/3. 📜 Decision Log",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "Idea_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations",
+          "operator": "equals"
+        },
+        {
+          "value": "📥 Inbox",
+          "folder": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations",
+          "operator": "equals"
+        },
+        {
+          "value": "🔍 Exploring",
+          "folder": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations",
+          "operator": "equals"
+        },
+        {
+          "value": "🧠 Integrated",
+          "folder": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "DecisionToMake_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/4. 🌌 Latent/2. ❓ Decisions to Make",
+          "operator": "equals"
+        },
+        {
+          "value": "🧊 On Ice",
+          "folder": "02 - Planning/4. 🌌 Latent/2. ❓ Decisions to Make",
+          "operator": "equals"
+        },
+        {
+          "value": "🔥 Active Pondering",
+          "folder": "02 - Planning/4. 🌌 Latent/2. ❓ Decisions to Make",
+          "operator": "equals"
+        },
+        {
+          "value": "🧠 Moved to Log",
+          "folder": "02 - Planning/4. 🌌 Latent/2. ❓ Decisions to Make",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    },
+    {
+      "name": "BucketList_Status",
+      "mappings": [
+        {
+          "value": "🛑 Archived",
+          "folder": "08 - Archive/2. Planning/4. 🌌 Latent/3. ⭐ Bucket List",
+          "operator": "equals"
+        },
+        {
+          "value": "📥 Dream",
+          "folder": "02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List",
+          "operator": "equals"
+        },
+        {
+          "value": "🗺️ Planning",
+          "folder": "02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List",
+          "operator": "equals"
+        },
+        {
+          "value": "✈️ In Progress",
+          "folder": "02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List",
+          "operator": "equals"
+        },
+        {
+          "value": "🏆 Achieved",
+          "folder": "02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List",
+          "operator": "equals"
+        }
+      ],
+      "autoUpdatePaths": true
+    }
+  ],
+  "autoAppendSuffix": true,
+  "ignoreFolders": [
+    "99 - Meta"
+  ],
+  "moveOnCreate": false,
+  "moveOnMetadataChange": true,
+  "moveOnStartup": false,
+  "automaticTriggers": true,
+  "debugLogging": false,
+  "processExistingFiles": false,
+  "processingDelay": 150,
+  "maxFilesPerBatch": 0,
+  "caseInsensitiveMatching": false,
+  "autoCreateFolders": true,
+  "showRibbonIcon": true,
+  "undoCheckpoints": [
+    {
+      "id": 1792247030977,
+      "timestamp": "2026-10-17T14:23:50.977Z",
+      "source": "auto",
+      "moveCount": 1,
+      "moves": [
+        {
+          "file": "🪞 Identity Statement - Mira.md",
+          "from": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/1. 🪞 Core Statements/🪞 Identity Statement - Mira.md",
+          "to": "08 - Archive/2. Planning/1. ⚖️ Alignment/1. 🪞 Core Statements/🪞 Identity Statement - Mira.md",
+          "rule": "Archive_Status=Archived"
+        }
+      ]
+    },
+    {
+      "id": 1792247174881,
+      "timestamp": "2026-10-17T14:26:14.881Z",
+      "source": "auto",
+      "moveCount": 1,
+      "moves": [
+        {
+          "file": "🪞 Identity Statement - Mira.md",
+          "from": "08 - Archive/2. Planning/1. ⚖️ Alignment/1. 🪞 Core Statements/🪞 Identity Statement - Mira.md",
+          "to": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/1. 🪞 Core Statements/🪞 Identity Statement - Mira.md",
+          "rule": "Archive_Status=Active"
+        }
+      ]
+    },
+    {
+      "id": 1792671205970,
+      "timestamp": "2026-10-22T12:13:25.970Z",
+      "source": "auto",
+      "moveCount": 1,
+      "moves": [
+        {
+          "file": "📂 Slack in the System - 2025 issues.md",
+          "from": "02 - Planning/3. 🚀 Execution/1. 📂 Projects/📂 Slack in the System - 2025 issues.md",
+          "to": "08 - Archive/2. Planning/3. 🚀 Execution/1. 📂 Projects/📂 Slack in the System - 2025 issues.md",
+          "rule": "Project_Status=🛑 Archived"
+        }
+      ]
+    },
+    {
+      "id": 1793093670991,
+      "timestamp": "2026-10-27T09:34:30.991Z",
+      "source": "auto",
+      "moveCount": 2,
+      "moves": [
+        {
+          "file": "🔹 Sunday money check 1.md",
+          "from": "_claude_backups/sa_trim_1027/🔹 Sunday money check.md",
+          "to": "02 - Planning/2. ♟️ Strategy/2. 🔹 Habits/🔹 Sunday money check 1.md",
+          "rule": "Habit_Status=🔄 Consistent"
+        },
+        {
+          "file": "📌 Collect the papers for the tax return 1.md",
+          "from": "_claude_backups/sa_trim_1027/📌 Collect the papers for the tax return.md",
+          "to": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks/📌 Collect the papers for the tax return 1.md",
+          "rule": "Task_Status=✅ Completed"
+        }
+      ]
+    }
+  ],
+  "undoMaxCheckpoints": 10,
+  "undoAutoCooldownMs": 2000,
+  "notificationMode": "onMove"
+}

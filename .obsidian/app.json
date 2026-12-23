@@ -1,0 +1,33 @@
+{
+  "propertiesInDocument": "hidden",
+  "rightToLeft": false,
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": false,
+  "showLineNumber": false,
+  "spellcheck": false,
+  "newFileLocation": "root",
+  "newFileFolderPath": "05 Notes",
+  "promptDelete": true,
+  "livePreview": true,
+  "attachmentFolderPath": "99 - Meta/4. Attachments/1. Inbox",
+  "strictLineBreaks": true,
+  "useTab": false,
+  "pdfExportSettings": {
+    "includeName": false,
+    "pageSize": "Letter",
+    "landscape": true,
+    "margin": "1",
+    "downscalePercent": 93
+  },
+  "openBehavior": "file:00 - Atlas/00. Homepage",
+  "defaultViewMode": "source",
+  "readableLineLength": false,
+  "focusNewTab": true,
+  "autoPairBrackets": true,
+  "userIgnoreFilters": [
+    "wiki/"
+  ],
+  "showUnsupportedFiles": true,
+  "deleteUnlinkedAttachments": "never",
+  "cssSnippets": []
+}

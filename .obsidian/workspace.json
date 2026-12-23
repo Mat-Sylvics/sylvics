@@ -1,0 +1,336 @@
+{
+  "main": {
+    "id": "sylvicsmainsplit",
+    "type": "split",
+    "direction": "vertical",
+    "children": [
+      {
+        "id": "sylvicsmaintabs1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "sylvicshomepage1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 - Atlas/00. Homepage.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00. Homepage"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "left": {
+    "id": "537a625f306a8745",
+    "type": "split",
+    "children": [
+      {
+        "id": "c45f60d9d8965710",
+        "type": "tabs",
+        "dimension": 65.87301587301587,
+        "children": [
+          {
+            "id": "a1c0000000000002",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a1c0000000000003",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a1c0000000000004",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "e3892955c5f6bea9",
+        "type": "tabs",
+        "dimension": 34.12698412698413,
+        "children": [
+          {
+            "id": "a1c0000000000005",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent files"
+            }
+          },
+          {
+            "id": "1dea7ed52b3707e1",
+            "type": "leaf",
+            "state": {
+              "type": "sylvics-sidebar-calendar",
+              "state": {},
+              "icon": "calendar-days",
+              "title": "Sylvics Calendar"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "44cfba1ba1e828d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "c6d883bba32c98a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1c0000000000007",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "00 - Atlas/00. Homepage.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.5,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.688673636249452,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Local graph"
+            }
+          },
+          {
+            "id": "a1c000000000000b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00 - Atlas/00. Control Center.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "a1c000000000000c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00 - Atlas/00. Control Center.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a1c000000000000d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00 - Atlas/00. Control Center.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "a1c0000000000008",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "00 - Atlas/00. Control Center.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
+          },
+          {
+            "id": "0251a0f0d40cb58c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c4276efc5ecd4176",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ]
+      },
+      {
+        "id": "006db9d1bc3913c2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cbb58fda47521d5d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 - Atlas/4. 🧰 Tools/01. Braindump.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01. Braindump"
+            }
+          },
+          {
+            "id": "1575f21a784238e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/🎵 0. Ambient Player.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🎵 0. Ambient Player"
+            }
+          },
+          {
+            "id": "4e9ddf75380939ac",
+            "type": "leaf",
+            "state": {
+              "type": "sylvics-timer-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "sylvics-timer-view"
+            }
+          },
+          {
+            "id": "b7ae907f9e8abb9b",
+            "type": "leaf",
+            "state": {
+              "type": "sage-chat-view",
+              "state": {},
+              "icon": "sprout",
+              "title": "Sage"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 293.8984375,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "workspaces:Manage workspace layouts": false,
+      "bases:Create new base": false,
+      "homepage:Open homepage": false,
+      "propmove:PropMove: Quick actions": false,
+      "templater-obsidian:Templater": false,
+      "sylvics-core:Open Sylvics Graph": false,
+      "sylvics-core:Open Sage Chat": false,
+      "sylvics-core:Open Sylvics Core Settings": false,
+      "sylvics-core:Open Sylvics Calendar": false,
+      "sylvics-core:Open Chronos Timer": false
+    }
+  },
+  "active": "sylvicshomepage1",
+  "lastOpenFiles": []
+}

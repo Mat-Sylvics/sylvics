@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Large-print card, postcard size</title>
+<!-- Readable at arm's length, with busy hands, by somebody tired. One bold grotesque, no serif.
+     Landscape postcard (148 x 105 mm), front and back. Print at 100 %, laminate. Six lines at most per side. -->
+<style>
+  @page { size: 148mm 105mm; margin: 0; }
+  body { margin: 0; background: #e9e7e2; font-family: Helvetica, Arial, sans-serif; color: #111; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding: 12px; }
+  .card { width: 148mm; height: 105mm; padding: 8mm 10mm; box-sizing: border-box; background: #fff; display: flex; flex-direction: column; }
+  .side { font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #888; margin-bottom: 3mm; }
+  h1 { font-size: 30pt; font-weight: 700; line-height: 1.05; margin: 0 0 5mm; }
+  ul, ol { font-size: 18pt; line-height: 1.3; margin: 0; padding-left: 0; list-style: none; }
+  ol { counter-reset: s; } ol li { counter-increment: s; } ol li::before { content: counter(s) ". "; font-weight: 700; }
+  b { font-weight: 700; }
+  @media print { body { background: none; display: block; padding: 0; } .card { page-break-after: always; } .side { display: none; } }
+</style>
+<div class="card">
+  <div class="side">Front</div>
+  <h1>Title</h1>
+  <ul><li>What you need, amount first</li><li>Second thing</li><li>Third thing</li></ul>
+</div>
+<div class="card">
+  <div class="side">Back</div>
+  <ol><li>First step, <b>the warning</b></li><li>Second step</li><li>Third step, <b>how long</b></li><li>Fourth step</li><li>Fifth step</li><li>Sixth step, at most</li></ol>
+</div>
+</html>

@@ -1,0 +1,32 @@
+{
+  "version": 4,
+  "homepages": {
+    "Main Homepage": {
+      "value": "00 - Atlas/00. Homepage",
+      "kind": "File",
+      "openOnStartup": true,
+      "openMode": "Keep open notes",
+      "manualOpenMode": "Keep open notes",
+      "view": "Reading view",
+      "revertView": false,
+      "openWhenEmpty": true,
+      "refreshDataview": false,
+      "autoCreate": false,
+      "autoScroll": false,
+      "pin": false,
+      "commands": [
+        {
+          "id": "obsidian-collapse-all-plugin:collapse-file-explorer",
+          "period": "Both"
+        },
+        {
+          "id": "obsidian-sidebar-toggler:hide-right-sidebar",
+          "period": "Both"
+        }
+      ],
+      "alwaysApply": true,
+      "hideReleaseNotes": false
+    }
+  },
+  "separateMobile": false
+}

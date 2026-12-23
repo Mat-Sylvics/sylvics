@@ -1,0 +1,19 @@
+Formula,What it does,Example
+=SUM(A2:A20),Adds a column,Total spent in a month
+=AVERAGE(B2:B20),Mean of a column,Average score
+=MEDIAN(B2:B20),"Middle value, not pulled by extremes",Typical house price
+"=COUNTIF(C2:C99,""Done"")",Counts cells that match,How many tasks are done
+"=SUMIF(C2:C99,""Food"",D2:D99)",Adds only matching rows,Spent on food
+"=IF(D2>100,""Over"",""OK"")",One of two answers,Flag a large expense
+"=XLOOKUP(G2,A2:A99,B2:B99,""Not found"")",Finds a value in another column,Price of a product by name
+"=VLOOKUP(G2,A2:B99,2,FALSE)","Older lookup, still everywhere","Same, in older sheets"
+"=TEXT(A2,""yyyy-mm-dd"")",Writes a date the way you want,2025-12-31
+=TODAY(),"Today's date, updated each day",Days until a deadline: =C2-TODAY()
+"=NETWORKDAYS(A2,B2)",Working days between two dates,Days left in a project
+"=ROUND(A2,2)",Rounds to 2 decimals,Prices
+=UNIQUE(A2:A99),The list without repeats,Every client once
+"=FILTER(A2:C99,C2:C99=""Open"")",Only the rows that match,Open tickets
+"=SORT(A2:C99,3,-1)","Sorted copy, by column 3, largest first",Top expenses
+=TRIM(A2),Removes extra spaces,Cleaning a pasted list
+"=A2&"" ""&B2",Joins text,First and last name
+"=IFERROR(A2/B2,0)",A fallback when a formula fails,Division by an empty cell

@@ -1,0 +1,54 @@
+# .sageignore : notes that Sage and the AI features must never read
+#
+# Every note matched by a rule in this file is
+#   - never sent to an AI provider (chat, tools, in-note AI buttons, skills),
+#   - never added to the semantic index (embeddings),
+#   - left out of the Sylvics graph.
+# This file sits in the root folder of the vault. Sylvics re-reads it within a
+# minute of a change, and before every Sage message.
+#
+# As shipped, this file has NO active rule: every line starts with "#".
+# To turn a rule on, delete the "#" and the space at the start of its line.
+#
+# SYNTAX (one rule per line)
+#   # text                 a comment; blank lines are ignored too
+#   Folder/Sub             a folder and everything in it, or a single note.
+#                          Number and emoji prefixes may be left out:
+#                          "03 - Areas/Finances" matches "03 - Areas/4. 💰 Finances".
+#                          A rule without * or ? also matches when its text
+#                          appears anywhere in a path ("Private" matches
+#                          "07 - Journal/Private/note.md").
+#   /Folder                leading slash: only this folder at the vault root
+#   Folder/                trailing slash: folders only
+#   *.canvas   draft-*     * = any characters except "/", ? = one character.
+#                          Without a "/" the rule is tested against every folder
+#                          name and file name.
+#   03 - Areas/**/tax.md   ** = any number of folders. In rules with * or ?,
+#                          write folder names exactly as they are in the vault.
+#   !Folder/Keep.md        keep a note that an EARLIER line excluded. Write the
+#                          exact path. It cannot override an ignored tag,
+#                          "sage: false", the settings lists or Ghost Mode.
+#   Upper and lower case are treated the same.
+#
+# OTHER WAYS TO EXCLUDE NOTES
+#   - one note: add  sage: false  to its properties (frontmatter)
+#   - by tag or path: Settings > Sylvics Core > Privacy & Paths (Ignore Tags, Ignore Paths)
+#   - everything except chosen folders: Ghost Mode, same settings page
+# To see what is excluded right now: Settings > Sylvics Core > Sage Agent >
+# "Show excluded notes".
+#
+# SUGGESTED RULES for the folders of the Sylvics vault that usually hold
+# sensitive material. They are OFF. Remove the leading "# " to enable one.
+#
+# Money: accounts, budgets, bills, taxes
+# /03 - Areas/Finances
+#
+# Medical records and health data
+# /03 - Areas/Health/Medical & Bio
+# /04 - Resources/Reference Library/Health & Body/Medical Records
+#
+# People and contacts
+# /04 - Resources/Entities/People
+#
+# The whole journal
+# /07 - Journal

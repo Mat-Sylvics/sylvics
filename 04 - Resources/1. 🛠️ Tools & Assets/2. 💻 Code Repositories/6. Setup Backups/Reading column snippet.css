@@ -1,0 +1,20 @@
+/* reading-column.css, 4 Jan 2025. Do not edit: see the rules. */
+/* Narrower text column, slightly looser lines, finished tasks greyed out. Nothing else. */
+body {
+  --file-line-width: 38rem;   /* about seventy characters to a line */
+}
+
+.markdown-preview-view,
+.markdown-source-view {
+  line-height: 1.65;
+}
+
+.markdown-preview-view h2 {
+  margin-top: 2.2em;
+  font-weight: 600;
+}
+
+/* finished tasks fade, they do not vanish */
+.task-list-item.is-checked {
+  opacity: 0.55;
+}

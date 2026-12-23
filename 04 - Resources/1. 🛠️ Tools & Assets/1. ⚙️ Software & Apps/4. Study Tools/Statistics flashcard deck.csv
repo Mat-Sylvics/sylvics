@@ -1,0 +1,141 @@
+front,back,lecture
+What is a population?,"Everyone or everything the question is about, whether or not you can measure them.",Lecture 1
+What is a sample?,The part of the population you actually measured.,Lecture 1
+What is a parameter?,A number that describes the population. Usually unknown.,Lecture 1
+What is a statistic?,"A number computed from the sample, used to estimate a parameter.",Lecture 1
+Why does a random sample matter more than a big one?,Size shrinks the noise; only randomness removes the bias. A huge biased sample is precisely wrong.,Lecture 1
+What is selection bias?,When the way units get into the sample is related to the thing you measure.,Lecture 1
+"What is wrong with this sentence: 'We asked our most active users, so the result represents our users.'",Active users are a selected group. It represents active users.,Lecture 1
+What is survivorship bias?,Looking only at the cases that made it through a filter and drawing conclusions about all cases.,Lecture 1
+What is a convenience sample?,"Whoever was easy to reach. Fast, cheap, and of unknown bias.",Lecture 1
+What does 'unit of analysis' mean?,"The thing one row stands for: a dispatcher, a shipment, a day. Decide it before counting anything.",Lecture 1
+Observational data vs an experiment?,"Observational: you watch what happened. Experiment: you assign the treatment, so the groups differ only by chance.",Lecture 1
+What is non-response bias?,The people who do not answer differ from those who do.,Lecture 1
+Sampling error vs bias?,Sampling error is random and shrinks with n. Bias is systematic and does not.,Lecture 1
+What does a sample tell you about the population?,An estimate with uncertainty. Never the population itself.,Lecture 1
+Mean vs median: which one for skewed data?,The median. A few large values pull the mean towards them.,Lecture 2
+What is the median?,"The middle value when sorted: half above, half below.",Lecture 2
+What does the standard deviation measure?,"Typical distance of the values from their mean, in the data's own units.",Lecture 2
+Variance in one line?,The average squared distance from the mean. The SD is its square root.,Lecture 2
+What is the interquartile range?,The distance between the 25th and 75th percentiles: the spread of the middle half.,Lecture 2
+What is a percentile?,The value below which that percentage of the data falls.,Lecture 2
+What is right skew?,A long tail towards large values. Mean above median.,Lecture 2
+What is an outlier?,A value far from the rest. Look at it before deleting it: it may be the story.,Lecture 2
+What is wrong with this sentence: 'The average dispatcher has 214 open exceptions.',"If 214 is the median, say median. The average would be pulled up by the dispatcher with 600.",Lecture 2
+Why start a bar chart's axis at zero?,Bar length encodes the value. A cut axis makes small differences look large.,Lecture 2
+What does a histogram show that a mean hides?,"The shape: skew, gaps, two peaks, outliers.",Lecture 2
+When is the mode useful?,"For categories, and to spot a second peak.",Lecture 2
+What is a five-number summary?,"Minimum, first quartile, median, third quartile, maximum.",Lecture 2
+Why report a spread with every centre?,A centre without spread hides how different the cases are.,Lecture 2
+What is a base rate?,How common something is before any evidence: the starting proportion.,Lecture 3
+What is base-rate neglect?,Judging from the evidence alone and ignoring how rare the thing was to begin with.,Lecture 3
+Probability of A or B (not exclusive)?,P(A) + P(B) - P(A and B).,Lecture 3
+Probability of A and B when independent?,P(A) x P(B).,Lecture 3
+What are complementary events?,A and not-A. P(not A) = 1 - P(A).,Lecture 3
+What does independent mean?,Knowing one tells you nothing about the other: P(A|B) = P(A).,Lecture 3
+Convert probability 0.2 to odds.,0.2 / 0.8 = 1 to 4.,Lecture 3
+Convert odds 3 to 1 to a probability.,3 / (3 + 1) = 0.75.,Lecture 3
+What is the gambler's fallacy?,"Believing a run of one outcome makes the other more likely next, when the events are independent.",Lecture 3
+What is a sample space?,The list of every possible outcome.,Lecture 3
+"What is wrong with this sentence: 'The test is 95% accurate, so a positive means a 95% chance.'","That ignores the base rate. If the condition is rare, most positives are false.",Lecture 3
+Why count in natural frequencies?,"Out of 1,000 cases, how many in each box. Base rates stop hiding.",Lecture 3
+What is expected value?,The probability-weighted average of the outcomes.,Lecture 3
+Mutually exclusive vs independent?,"Exclusive events cannot both happen, so they are dependent: one happening rules out the other.",Lecture 3
+What is P(A|B)?,The probability of A among the cases where B happened.,Lecture 4
+Formula for P(A|B)?,P(A and B) / P(B).,Lecture 4
+Why is P(A|B) not P(B|A)?,Different denominators. P(fever|flu) is high; P(flu|fever) much lower.,Lecture 4
+What is the confusion of the inverse?,Treating P(A|B) as if it were P(B|A).,Lecture 4
+What is sensitivity?,"Of those who have it, the share the test catches.",Lecture 4
+What is specificity?,"Of those who do not have it, the share the test clears.",Lecture 4
+What is a false positive?,The test says yes; the truth is no.,Lecture 4
+What is a false negative?,The test says no; the truth is yes.,Lecture 4
+What is the positive predictive value?,"Of the positives, the share that are real. Depends heavily on the base rate.",Lecture 4
+Bayes' rule in words?,Prior odds times how much more likely the evidence is if true than if false gives posterior odds.,Lecture 4
+What is a likelihood ratio?,P(evidence|true) / P(evidence|false).,Lecture 4
+Draw the tree for a test result.,"Split by truth first (base rate), then by result (sensitivity, specificity). Read across the positives.",Lecture 4
+"What is wrong with this sentence: 'Most late shipments use carrier X, so carrier X is usually late.'","That is P(X|late), not P(late|X). Carrier X may just carry most shipments.",Lecture 4
+Law of total probability?,P(A) = P(A|B)P(B) + P(A|not B)P(not B).,Lecture 4
+What is a sampling distribution?,The distribution a statistic would have over many repeated samples.,Lecture 5
+What is the standard error?,The standard deviation of a statistic across repeated samples.,Lecture 5
+Standard error of a mean?,SD / square root of n.,Lecture 5
+Standard error of a proportion?,Square root of p(1 - p) / n.,Lecture 5
+What happens to the standard error if n is four times bigger?,It halves.,Lecture 5
+Central limit theorem in one line?,"Means of large enough samples are roughly normal, whatever the data's shape.",Lecture 5
+What does 'large enough' depend on?,How skewed the data is. More skew needs more n.,Lecture 5
+SD vs SE?,SD describes the spread of the data. SE describes the uncertainty of an estimate.,Lecture 5
+What is wrong with this sentence: 'The standard error shows how spread out our users are.',"That is the standard deviation. The SE is about the estimate, and it shrinks with n.",Lecture 5
+Why does a bigger sample give a more precise estimate?,Random errors cancel more as more units are averaged.,Lecture 5
+Does a bigger sample fix bias?,No. It makes a biased estimate more precisely wrong.,Lecture 5
+What is the law of large numbers?,Sample averages settle towards the true mean as n grows.,Lecture 5
+How much of a normal distribution lies within 2 SD?,About 95%.,Lecture 5
+Why simulate a sampling distribution?,"Drawing many samples makes the standard error something you can see, not a formula.",Lecture 5
+What is a 95% confidence interval?,"A range from a method that, over many samples, captures the true value 95% of the time.",Lecture 6
+What is wrong with this sentence: 'There is a 95% chance the true value is in this interval.',"The 95% belongs to the method, not this interval. This one either contains the value or not.",Lecture 6
+What is wrong with this sentence: '95% of the data falls inside the confidence interval.',"The interval is about the estimate, not the data. Most data can fall outside it.",Lecture 6
+"What is wrong with this sentence: 'If we repeated the study, 95% of results would fall in this interval.'","It is 95% of intervals that would capture the true value, not 95% of estimates in this one.",Lecture 6
+What is wrong with this sentence: 'The interval shows where the sample mean probably is.',The sample mean is known exactly. The interval is about the population value.,Lecture 6
+"Margin of error for a proportion, 95%?",1.96 x square root of p(1 - p) / n.,Lecture 6
+What makes an interval narrower?,"Bigger n, less variable data, or lower confidence.",Lecture 6
+Why 1.96?,About 95% of a normal distribution lies within 1.96 SD of the mean.,Lecture 6
+When does the simple interval for a proportion fail?,"Near 0 or 100%, or with few cases.",Lecture 6
+What does a wide interval tell you?,That the data cannot pin the value down. Say so.,Lecture 6
+"Issue 31: 52% of 1,196 opened. Interval?",About 49.2 to 54.8%.,Lecture 6
+Why never a bare percentage on a slide?,A percentage without its interval is an anecdote with a decimal point.,Lecture 6
+99% vs 95% interval?,The 99% one is wider: more confidence costs precision.,Lecture 6
+Two intervals overlap a little. Does that mean no difference?,No. Compare the difference and its own interval.,Lecture 6
+What do you compare when comparing two groups?,"The difference between them, with its own uncertainty.",Lecture 7
+Standard error of a difference between independent means?,Square root of SE1 squared plus SE2 squared.,Lecture 7
+Paired vs independent samples?,"Paired: the same units measured twice. Use the differences, which removes between-unit noise.",Lecture 7
+What is a confounder?,Something connected to both the supposed cause and the outcome.,Lecture 7
+Why randomise?,"So that confounders are balanced between groups by chance, not by choice.",Lecture 7
+Absolute vs relative difference?,"From 40% to 45% is 5 points absolute, 12.5% relative. Say which.",Lecture 7
+What is regression to the mean?,"Extreme results tend to be followed by less extreme ones, with no cause needed.",Lecture 7
+"What is wrong with this sentence: 'Teams that used the new screen resolved more, so the screen works.'","Without random assignment, the teams that chose it may differ in other ways.",Lecture 7
+What is Simpson's paradox?,"A trend in every subgroup reverses when the groups are combined, because group sizes differ.",Lecture 7
+Effect size in one line?,"How big the difference is, in units someone cares about.",Lecture 7
+Why look at both groups' spreads?,A difference of means can hide that the groups overlap almost completely.,Lecture 7
+What is a control group?,"The group that does not get the change, to show what would have happened anyway.",Lecture 7
+When can two groups not be compared fairly?,When something other than the treatment differs between them.,Lecture 7
+Interval for a difference includes zero. What does it say?,The data are compatible with no difference. Not proof of none.,Lecture 7
+What is a null hypothesis?,"The boring explanation: no difference, no effect.",Lecture 8
+What is a p-value?,"If the null were true, how often data at least this extreme would appear.",Lecture 8
+What is wrong with this sentence: 'p = 0.03 means a 3% chance the null is true.',The p-value assumes the null. It says nothing directly about its probability.,Lecture 8
+"What is wrong with this sentence: 'Not significant, so there is no effect.'",Absence of evidence. The study may be too small to see it.,Lecture 8
+What is a type I error?,Rejecting a null that is true: a false alarm.,Lecture 8
+What is a type II error?,Missing a real effect.,Lecture 8
+What is alpha?,"The false alarm rate you accept, often 0.05.",Lecture 8
+Significant vs important?,Significant: unlikely under the null. Important: big enough to matter. Large samples make tiny effects significant.,Lecture 8
+What is p-hacking?,Trying analyses until one crosses 0.05.,Lecture 8
+Why do many tests produce false positives?,"At alpha 0.05, one test in twenty on pure noise comes out significant.",Lecture 8
+One-sided vs two-sided test?,Two-sided looks for a difference either way. Choose before seeing the data.,Lecture 8
+What does a test statistic measure?,"How far the estimate is from the null value, in standard errors.",Lecture 8
+How do p-values and intervals relate?,A 95% interval excludes the null value exactly when the two-sided p is below 0.05.,Lecture 8
+What should you report instead of only p?,"The estimate, its interval, and how the data were collected.",Lecture 8
+What is an A-B test?,A randomised experiment comparing two versions on the same kind of unit.,Lecture 9
+Why decide the sample size before starting?,So you do not stop when the result looks good.,Lecture 9
+What is peeking?,Checking results repeatedly and stopping at the first significant one. Inflates false positives.,Lecture 9
+What is the unit of randomisation?,The thing assigned to A or B. Analyse at that level.,Lecture 9
+Why can dispatchers in one office not be independent units?,They share an office and a list. What happens to one spills onto the others.,Lecture 9
+What is the novelty effect?,A new version does well at first because it is new.,Lecture 9
+Halve the effect you hope for: what happens to the sample size?,It roughly quadruples.,Lecture 9
+What is a sample ratio mismatch?,Groups much more uneven than the split you set. Something in the assignment is broken.,Lecture 9
+What is a guardrail metric?,A number that must not get worse while you chase the main one.,Lecture 9
+Why one primary metric?,"With many, one will move by chance.",Lecture 9
+Why run a full week or more?,Behaviour differs by weekday. A test over Monday alone measures Mondays.,Lecture 9
+What is wrong with this sentence: 'Let us just run it for a week and see.',"How long depends on the sample size, which depends on the effect you care about. Size it first.",Lecture 9
+What is interference between groups?,"Treatment affects the control group, so the difference shrinks or vanishes.",Lecture 9
+"A-B test result, what to write down?","The difference, its interval, the sample size, the dates, and what was assumed.",Lecture 9
+What is power?,The chance of detecting an effect of a given size if it is really there.,Lecture 10
+Usual target for power?,0.80.,Lecture 10
+What four things set the sample size?,"Baseline rate, smallest difference worth having, alpha, power.",Lecture 10
+"Baseline 40%, difference 5 points, alpha 0.05, power 0.80: per group?","About 1,530.",Lecture 10
+"Same, difference 2.5 points?","Over 6,000 per group.",Lecture 10
+What is the minimum detectable effect?,The smallest difference the planned test can reliably see.,Lecture 10
+Why is a small study's significant result often too big?,Only the lucky overestimates cross the line. The winner's curse.,Lecture 10
+What does low power do to significant results?,"Fewer of them are real, and those that are are exaggerated.",Lecture 10
+Why is stopping early dangerous?,Early results swing widely. Stopping on a swing inflates the effect and the false positive rate.,Lecture 10
+What is a sequential design?,A plan that allows looks at fixed points with stricter thresholds.,Lecture 10
+Power vs sample size: which way?,"More units, more power, for the same effect.",Lecture 10
+What does an underpowered test usually say?,Nothing either way. A waste presented as a no.,Lecture 10
+How long will the test take?,"Sample needed divided by units per day. For some customers, never.",Lecture 10
+Where should the assumptions live?,"In one place, at the top, with their reasons written next to them.",Lecture 10

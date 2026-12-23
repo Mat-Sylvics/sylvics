@@ -1,0 +1,10 @@
+NUMBER STYLE FOR WRITING
+Test: read the sentence aloud. If I would not say the number that way across a table, it is written wrong.
+
+1. One to nine in words, 10 and up in figures. A measurement is always a figure: 5 days, 2 kg.
+2. "percent" as a word. The sign is for charts.
+3. Thousands with a comma: 2,215. No full stop.
+4. Money with the word after it: 1,400 euros. Never a symbol at the start of a sentence.
+5. Ranges in words: between a tenth and three tenths. Too awkward to say? It goes in a chart.
+6. No number in a headline unless the number is the news.
+7. Dates as 9 January: the day first, no ordinals.

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Typeface pairing: two faces</title>
+<!-- A humanist serif for the essay, a plain grotesque for labels. Both open-licensed. Put their names in the two variables;
+     Georgia and Helvetica stand in, as most mail programs do anyway. Design for the fallback. -->
+<style>
+  :root { --text: Georgia, serif; --label: Helvetica, Arial, sans-serif; }
+  body { margin: 0; padding: 36px 20px; background: #fff; color: #222; }
+  .col { max-width: 63ch; margin: 0 auto; }
+  .label { font: 13px/1.4 var(--label); font-variant: small-caps; letter-spacing: 0.06em; color: #666; }
+  .text { font: 18px/1.55 var(--text); }
+  .note { font: 12px/1.4 var(--label); color: #999; margin-top: 24px; }
+</style>
+<div class="col">
+  <p class="label">Chapter 1 · Essay</p>
+  <p class="text">A serif at this size reads like a letter and not like a product update. Numbers like 214 sit in the sentence without shouting, and the eye keeps its place across the line.</p>
+  <p class="label">Label · date, caption, credit</p>
+  <p class="note">Text 18 px, line height 1.55. Labels 13 px, small capitals, slightly spaced. Line length 60 to 66 characters.</p>
+</div>
+</html>

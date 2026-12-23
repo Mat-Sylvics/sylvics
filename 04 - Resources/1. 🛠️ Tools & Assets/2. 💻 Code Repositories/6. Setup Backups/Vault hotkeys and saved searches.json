@@ -1,0 +1,19 @@
+{
+  "about": "The eight shortcuts and four saved searches allowed in this vault. Changing any of them counts as a structural change under the rules. 'hotkeys' is a copy of .obsidian/hotkeys.json; 'saved_searches' are Dataview queries, each pasted into a ```dataview block where it is needed.",
+  "hotkeys": {
+    "sylvics-core:open-today-daily-note": [{ "modifiers": ["Mod"], "key": "D" }],
+    "sylvics-core:neural-core-open-braindump": [{ "modifiers": ["Mod"], "key": "J" }],
+    "templater-obsidian:create-new-note-from-template": [{ "modifiers": ["Mod", "Shift"], "key": "T" }],
+    "global-search:open": [{ "modifiers": ["Mod", "Shift"], "key": "F" }],
+    "app:go-back": [{ "modifiers": ["Mod", "Alt"], "key": "ArrowLeft" }],
+    "app:go-forward": [{ "modifiers": ["Mod", "Alt"], "key": "ArrowRight" }],
+    "editor:toggle-checklist-status": [{ "modifiers": ["Mod"], "key": "L" }],
+    "sylvics-core:open-this-week-review": [{ "modifiers": ["Mod", "Shift"], "key": "W" }]
+  },
+  "saved_searches": {
+    "Tasks with no project": "LIST FROM #task WHERE !Related_Projects OR length(Related_Projects) = 0 SORT file.name",
+    "Literature notes older than a week with nothing written": "LIST FROM \"05 - Literature\" WHERE created < date(today) - dur(7 days) AND !Synthesis SORT created",
+    "Permanent notes with fewer than two links": "LIST FROM \"06 - Permanent\" WHERE length(file.outlinks) < 2 SORT file.name",
+    "Everything created in the last seven days": "LIST WHERE created >= date(today) - dur(7 days) SORT created DESC"
+  }
+}

@@ -1,0 +1,346 @@
+---
+type: medical
+Status: Seldom
+Type: Clinic
+Emergency: No
+Location: "[[🏙️ Averley|Averley]], beside the library car park"
+Rating: "4"
+Departments:
+  - name: General practice
+    status: Mum's doctor, same one since the nineties
+  - name: Practice nurse
+    status: Wound checks, Tuesday and Friday
+  - name: District nursing
+    status: Home visits in the first fortnight
+  - name: Physiotherapy referrals
+    status: Sent on to the hospital gym
+Insurance:
+  - provider: Public scheme
+    coverage: Everything Mum needed
+Session_Logs:
+  - date: 2025-06-20
+    cost: 0
+    text: Wound check with Mum. Healing well. She asked when she could kneel in the garden; the nurse said not to ask yet.
+  - date: 2025-06-06
+    cost: 0
+    text: Prescription and the district nurse form. Forty minutes. Finished Snow on cholera in a doctor's waiting room, which felt pointed.
+Companions:
+  - "[[Agnes Castellan]]"
+Resources: []
+Related_Files: []
+Header_Schema:
+  - color: "#10b981"
+    icon: 🚦
+    label: How often
+    key: Status
+    type: select
+    options:
+      - Regular
+      - Now and then
+      - Seldom
+      - Avoid
+    formula: ""
+    folder: ""
+    hideZero: false
+    subFormula: "const f = p.Favorite === true || p.Favorite === 'true'; return f ? '<span style=\"color:#f472b6;\">♥ Favourite</span>' : '<span style=\"opacity:.35;\" title=\"Not a favourite: click to change\">♡</span>';"
+    subFields:
+      - key: Favorite
+        label: Favourite
+        type: toggle
+    subTitle: Favourite
+  - color: "#e5e7eb"
+    icon: 🏷️
+    label: Type
+    key: Type
+    type: select
+    options:
+      - Hospital
+      - Clinic
+      - Pharmacy
+      - Dentist
+      - Specialist
+      - Optometrist
+      - Vet
+      - Laboratory
+      - Counselling
+      - Other
+    formula: ""
+    folder: ""
+    hideZero: false
+    subFields:
+      - key: Emergency
+        label: Takes emergencies
+        type: select
+        options:
+          - Yes
+          - No
+    subFormula: "return p.Emergency === 'Yes' ? '🚑 Takes emergencies' : '<span style=\"opacity:.45;\">No emergency care</span>';"
+    subTitle: Emergency care
+  - key: Last_Visit
+    label: Last visit
+    icon: 🗓️
+    type: formula
+    options: []
+    formula: "const s = v => v && v.toISODate ? v.toISODate() : v instanceof Date ? v.toISOString().slice(0, 10) : String(v || '').slice(0, 10); const L = (p.Session_Logs || []).map(l => s(l && l.date)).filter(x => /^\\d{4}-\\d{2}-\\d{2}$/.test(x)).sort(); if (!L.length) return {html: '<span style=\"opacity:.45;font-weight:500;font-size:.72em;\">Nothing logged yet</span>'}; const [y, m, d] = L[L.length - 1].split('-').map(Number); return d + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m - 1] + ' ' + y;"
+  - color: "#e5e7eb"
+    icon: 📍
+    label: Location
+    key: Location
+    type: text
+    options: []
+    formula: ""
+    folder: ""
+    hideZero: false
+  - color: "#e5e7eb"
+    icon: ⭐
+    label: Rating
+    key: Rating
+    type: stars
+    options: []
+    formula: ""
+    folder: ""
+    hideZero: false
+    whenLabel:
+      key: Status
+      match: ^(Want to Go|Want to Visit|Wishlist|Planning|Bucket List)$
+      label: Want it
+      icon: 💭
+Dashboard_Layout:
+  - color: "#10b981"
+    icon: 📋
+    label: Overview
+    key: ""
+    type: tab_marker
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+  - color: "#10b981"
+    icon: 📝
+    label: MY TAKE
+    key: Review
+    type: textarea
+    folder: ""
+    options: []
+    options2: []
+    width: 50%
+    hideZero: false
+    allowCreate: true
+    autoHeight: true
+  - color: "#10b981"
+    icon: 🪪
+    label: INSURANCE
+    key: Insurance
+    type: sylvics_insurance
+    folder: ""
+    options: []
+    options2: []
+    width: 50%
+    hideZero: false
+    allowCreate: true
+    noStretch: true
+  - color: "#10b981"
+    icon: 🗓️
+    label: NEXT TIME
+    key: Upcoming_Events
+    type: sylvics_upcoming_events
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+    itemName: PLAN
+    itemNames: plans
+    hideProgress: true
+    hideDone: true
+    noStretch: true
+    slimEmpty: true
+  - color: "#10b981"
+    icon: 🧾
+    label: Details
+    key: ""
+    type: tab_marker
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+  - color: "#10b981"
+    icon: 🏬
+    label: SERVICES
+    key: Departments
+    type: sylvics_departments
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+  - color: "#10b981"
+    icon: 🗓️
+    label: Log
+    key: ""
+    type: tab_marker
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+  - color: "#10b981"
+    icon: 🗒️
+    label: VISITS
+    key: Session_Logs
+    type: maintenance_log
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+    countWord: visit written down
+    countWords: visits written down
+    totalWord: spent
+    addLabel: + ADD A VISIT
+    emptyText: No visit written down yet.
+    addTitle: A visit
+    editTitle: Edit the visit
+    textLabel: What happened
+    costLabel: Spent
+    noStretch: true
+  - color: "#10b981"
+    icon: 👤
+    label: PEOPLE
+    key: Companions
+    type: link_list
+    folder: 04 - Resources/3. 🌐 Entities/1. 👥 People/👤 Contacts
+    options: []
+    options2: []
+    width: 100%
+    hideZero: true
+    allowCreate: true
+    fill: true
+    noStretch: true
+    hideEmpty: true
+  - color: "#10b981"
+    icon: 📓
+    label: IN THE JOURNAL
+    key: ""
+    type: journal_mentions
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+    hideEmpty: true
+  - color: "#10b981"
+    icon: 🔗
+    label: Links
+    key: ""
+    type: tab_marker
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+  - color: "#10b981"
+    icon: 🩸
+    label: BLOOD PANELS
+    key: ""
+    type: custom_dataview
+    folder: 🩸 0. Bloodwork Masterpage
+    options:
+      - TABLE WITHOUT ID file.link AS "Panel", Date, Physician FROM "03 - Areas/1. 🏋️ Health/3. Medical & Bio/Bloodwork" WHERE contains(string(Clinic), this.file.name) SORT Date DESC LIMIT 25
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+    hideEmpty: true
+  - color: "#10b981"
+    icon: 📚
+    label: RESOURCES
+    key: Resources
+    type: resource_grid
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+    fill: true
+    noStretch: true
+  - color: "#10b981"
+    icon: 🔗
+    label: LINKED FROM
+    key: ""
+    type: linked_from
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+    hideEmpty: true
+    fill: true
+    groupByKind: true
+    notInText: true
+  - color: "#10b981"
+    icon: ⏹️
+    label: END OF TABS
+    key: ""
+    type: end_tabs
+    folder: ""
+    options: []
+    options2: []
+    width: 100%
+    hideZero: false
+    allowCreate: true
+Minimal_Setup: false
+Centered_Title: true
+Immersive_Header: Standard
+Dashboard_Header_Color: "#10b981"
+Strip_Emojis: true
+Inherit_Blueprint: ""
+cssclasses:
+  - sylvics-dashboard
+sylvics-up: "[[0. Establishments Masterpage]]"
+sylvics-fullscreen: true
+Review: |-
+  *Fictional place.* The health centre in [[🏙️ Averley]]: a low 1970s building with a ramp, a noticeboard about a walking group, and a receptionist who has known my mother for thirty years and therefore knows more about me than I would like.
+
+  It is Mum's surgery, not mine. It was mine as a child: every injection I had before eighteen happened here. I sat in its waiting room **twice in June 2025**, on either side of the knee.
+
+  - **6 June**, three days after the operation, while she was still on the ward. I came to collect a prescription and the form for the district nurse, and waited forty minutes under a poster about salt.
+  - **20 June**, with [[Agnes Castellan]] herself, for the wound check. She walked in on her stick and refused the wheelchair by not appearing to see it.
+
+  Between those two visits I wrote [[🕯️ Sitting in a hospital corridor in Averley]]. This waiting room is the gentler version of that corridor: same plastic chairs, less arithmetic.
+
+  She does not complain, and the family has learned to read that as a symptom. The nurse here has learned it too, and asks her the question twice.
+
+  **Tips for next time**
+
+  - The car park is the library's. Odile parks there and dares anyone to say so.
+  - **Ask the nurse, not Mum**, how it is going. Then ask Mum anyway.
+  - Friday appointments run late. Bring the book.
+  - Ines has the after-hours number. I should have it too, and now do, on the card in my wallet.
+Dashboard_Prefix: HEALTH
+Dashboard_Prefix_Color: "#6fd5b3"
+syl-icon: 🏥
+Resources_Urls: []
+created: 2025-06-08
+updated: 2025-06-22
+demo: true
+Favorite: false
+Dashboard_Background: 99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Health.png
+Upcoming_Events: []
+---
+
+```sylvics-view
+EntityDashboardHero
+```
