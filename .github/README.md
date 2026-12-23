@@ -56,4 +56,8 @@ Sylvics is made by Verdant Cybernetics, an independent studio. It is not affilia
 
 ## Licence
 
-DRAFT, TO DECIDE BEFORE PUBLISHING: the notes and templates may be used and changed for your own vault. The art, the Sylvics Core plugin and the Sylvics name are © Verdant Cybernetics and may not be redistributed.
+Three kinds of content, three sets of terms (full text in [LICENSE](../LICENSE)):
+
+- **Notes and templates**: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Use and adapt them freely for your own notes; credit Sylvics; don't sell them.
+- **Art, scenes and sounds**: all rights reserved. Use them inside your own copy of Sylvics only.
+- **The Sylvics Core plugin**: all rights reserved. Install and use it; don't copy, change or redistribute it.

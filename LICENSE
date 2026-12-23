@@ -1,0 +1,49 @@
+Sylvics Example Vault: licence
+Copyright (c) 2026 Verdant Cybernetics. Draft of 23 December 2026.
+
+This repository has three kinds of content, under three different terms.
+
+1. NOTES AND TEMPLATES: Creative Commons BY-NC-SA 4.0
+
+   The Markdown notes (.md files), templates and Canvas files are licensed under
+   the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+   licence: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+   In short: you may use, copy, share and adapt them, as long as you
+   - credit "Sylvics (sylvics.app)",
+   - do not use them for commercial purposes (for example, selling them or a
+     vault, template pack or course built on them),
+   - share your adaptations under the same licence.
+
+   Using them for your own notes, at work or at home, is always fine.
+
+2. ART, SCENES AND SOUNDS: all rights reserved
+
+   The pictures, animated scenes, GIFs, videos and sounds (files ending in
+   .gif, .jpg, .jpeg, .png, .webp, .mp4, .mp3 and similar) are the property of
+   Verdant Cybernetics or of their authors. You may use them only inside your
+   own copy of Sylvics. You may not reuse, redistribute, sell or publish them
+   elsewhere, alone or as part of another product, without written permission.
+
+3. THE SYLVICS CORE PLUGIN: all rights reserved
+
+   The folder .obsidian/plugins/sylvics-core is proprietary software of
+   Verdant Cybernetics. You may install and run it in your own Obsidian vaults.
+   You may not copy it outside those vaults, redistribute it, modify it,
+   decompile or reverse-engineer it (except where the law expressly allows),
+   or use it, in whole or in part, to build another product. Its use is also
+   subject to the terms at https://sylvics.app/legal/
+
+   The other plugins and the theme in .obsidian/ belong to their authors and
+   keep their own licences.
+
+THE NAME
+
+"Sylvics", "Verdant Cybernetics" and their logos identify our products. No
+licence above grants any right to use them, except to credit Sylvics as asked
+in part 1.
+
+Sylvics is an independent product, not affiliated with, endorsed or sponsored
+by Obsidian.
+
+Questions or permission requests: https://sylvics.app/about/
